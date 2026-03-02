@@ -1,5 +1,23 @@
-This is your template repository!
+<div align="center">
 
-You will make all changes in the `changes` branch.
+# Intro React
 
-This repository is licensed under [MIT](../LICENSE) (c) 2019 GitHub, Inc.
+A robot powered training repository :robot:
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-green?style=flat-square)
+
+[Live Demo](https://lab.github.com/githubtraining/introduction-to-react)
+
+</div>
+
+---
+
+## Quick Start
+
+```bash
+git clone https://github.com/stussysenik/intro-react.git
+cd intro-react
+npm install  # or bun install
+npm run dev
+```
